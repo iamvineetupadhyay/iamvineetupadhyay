@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Hey+there!+I'm+Vineet+Kumar+Upadhyay+👋;Backend+Developer+%7C+System+Builder+🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Hey+there!+I'm+Vineet+Kumar+Upadhyay+;Backend+Developer+%7C+System+Builder+)](https://git.io/typing-svg)
 
 <!-- Visitor Counter -->
 ![Visitor Count](https://komarev.com/ghpvc/?username=iamvineetupadhyay&label=Profile+Views&color=F97316&style=for-the-badge)
