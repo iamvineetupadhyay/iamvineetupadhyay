@@ -111,15 +111,22 @@ Webhook Receiver  →  Pipeline Scheduler  →  Kafka Event Bus
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-stats-extended.vercel.app/api?username=iamvineetupadhyay&show_icons=true&theme=tokyonight&hide_border=true" />
+</td>
+<td width="50%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamvineetupadhyay&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" />
+</td>
+</tr>
+</table>
+</p>
 
-![Vineet's GitHub Stats](https://github-stats-extended.vercel.app/api?username=iamvineetupadhyay&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=iamvineetupadhyay&layout=compact&theme=tokyonight&hide_border=true&hide=html,css)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=iamvineetupadhyay&theme=tokyonight&hide_border=true)
-
-</div>
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=iamvineetupadhyay&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
