@@ -113,9 +113,9 @@ Webhook Receiver  →  Pipeline Scheduler  →  Kafka Event Bus
 
 <div align="center">
 
-![Vineet's GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamvineetupadhyay&show_icons=true&theme=tokyonight&hide_border=true)
+![Vineet's GitHub Stats](https://github-stats-extended.vercel.app/api?username=iamvineetupadhyay&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamvineetupadhyay&layout=compact&theme=tokyonight&hide_border=true&hide=html,css)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=iamvineetupadhyay&layout=compact&theme=tokyonight&hide_border=true&hide=html,css)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=iamvineetupadhyay&theme=tokyonight&hide_border=true)
 
