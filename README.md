@@ -135,7 +135,7 @@ Webhook Receiver  →  Pipeline Scheduler  →  Kafka Event Bus
 - 🥇 **Robocon 2025 Final Round** — IEC Robotics Team
 - 📜 **Postman API Fundamentals** — Student Expert Certification
 - 🤖 **Core Member** — IEC Robotics Club
-- 🌐 **GDG IEC** — Google Developer Group Member
+- 🌐 **GDG IEC** — Google Developer Group Core Member 2024
 
 ---
 
